@@ -8,14 +8,20 @@
 - 🚀 Building projects to improve my programming skills.
 - 📚 Always curious to learn something new.
 
+
+### 💡 A Little More About Me
+
+- 🧩 I enjoy solving programming problems.
+- 🛠️ I like learning by building real projects.
+- 🌐 Exploring software and web development.
+
+
 ### 🛠️ Languages & Tools
-- C
-- Python
-- HTML & CSS
-- JavaScript (Learning)
-- SQLite
-- Git & GitHub
-- VS Code
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,sqlite,git,github,vscode" />
+</p>
+
 
 ### 📌 Projects
 - **PassKey** – A Python-based password manager project.
