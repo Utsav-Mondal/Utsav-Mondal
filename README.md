@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**Utsav-Mondal/Utsav-Mondal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Utsav Mondal! 👋
 
-Here are some ideas to get you started:
+### 🎓 About Me
+- 💻 Computer Science Engineering student.
+- 🌱 Currently learning C and Python.
+- 🔭 Interested in Software Development and Technology.
+- 🚀 Building projects to improve my programming skills.
+- 📚 Always curious to learn something new.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+- C
+- Python
+- HTML & CSS
+- JavaScript (Learning)
+- SQLite
+- Git & GitHub
+- VS Code
+
+### 📌 Projects
+- **PassKey** – A Python-based password manager project.
+- **Student Planner** – A student-focused web application.
+
+### 🎯 Current Goals
+- Strengthen my programming fundamentals.
+- Improve my problem-solving skills.
+- Build practical projects.
+- Learn new technologies.
+
+### 📫 Connect With Me
+- GitHub: [@Utsav-Mondal](https://github.com/Utsav-Mondal)
