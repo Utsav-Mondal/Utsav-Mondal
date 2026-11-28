@@ -33,5 +33,5 @@
 - Build practical projects.
 - Learn new technologies.
 
-### 📫 Connect With Me
+###  Connect With Me
 - GitHub: [@Utsav-Mondal](https://github.com/Utsav-Mondal)
